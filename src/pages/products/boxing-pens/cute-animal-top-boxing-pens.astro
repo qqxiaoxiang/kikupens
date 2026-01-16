@@ -1,0 +1,170 @@
+---
+import Layout from '../../../layouts/Layout.astro';
+import InquiryForm from '../../../components/InquiryForm.astro';
+---
+
+<Layout
+  title="Cute Animal Boxing Pens - KUKI pens"
+  description="Cute animal top boxing pens with custom logo support. Factory-direct wholesale ballpoint pens for gifts, promotions, and school use."
+>
+  <!-- Hero -->
+  <section class="relative w-full h-[50vh] min-h-[420px] overflow-hidden">
+    <img
+      src="https://res.cloudinary.com/dcfcz3rvj/image/upload/f_auto,q_auto/ali2/kf/H91d725fff98549189b917d3fc71cab71Y.jpg"
+      alt="Cute animal boxing pens"
+      class="absolute inset-0 w-full h-full object-contain bg-slate-900"
+    />
+    <div class="absolute inset-0 bg-gradient-to-t from-black/70 via-black/30 to-transparent flex items-end">
+      <div class="container mx-auto px-4 py-16 text-white">
+        <p class="uppercase tracking-widest text-sm text-white/70 mb-3">Boxing Pens</p>
+        <h1 class="text-4xl md:text-5xl font-bold mb-4">
+          Cute Animal Top Boxing Pens
+        </h1>
+        <p class="text-lg md:text-xl max-w-3xl text-white/90">
+          Kawaii cat and dog toy pens designed for kids, gifts, and promotional campaigns with custom logo printing.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Product Overview -->
+  <section class="py-16 bg-white">
+    <div class="container mx-auto px-4">
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-start">
+        <div>
+          <div class="grid grid-cols-2 gap-4 mb-6">
+            {[
+              "https://res.cloudinary.com/dcfcz3rvj/image/upload/f_auto,q_auto/ali2/kf/H91d725fff98549189b917d3fc71cab71Y.jpg",
+              "https://res.cloudinary.com/dcfcz3rvj/image/upload/f_auto,q_auto/ali2/kf/H4b8d5efce5fe41ee81846408456ace09i.jpg",
+              "https://res.cloudinary.com/dcfcz3rvj/image/upload/f_auto,q_auto/ali2/kf/H78d1821be4874bf59793061a167aa7cbM.jpg",
+              "https://res.cloudinary.com/dcfcz3rvj/image/upload/f_auto,q_auto/ali2/kf/Ha1e287097bf346cd821812f00de8ffd5H.jpg"
+            ].map((img) => (
+              <div class="rounded-xl overflow-hidden shadow-md bg-gray-50">
+                <img src={img} alt="Boxing pen detail" class="w-full h-48 object-contain bg-white p-3" loading="lazy" />
+              </div>
+            ))}
+          </div>
+          <div class="rounded-2xl overflow-hidden shadow-xl">
+            <img
+              src="https://res.cloudinary.com/dcfcz3rvj/image/upload/f_auto,q_auto/ali2/kf/H141dd74e0fa2466b8af345dbd7df8ae7m.jpg"
+              alt="Boxing pen variations"
+              class="w-full h-72 object-contain bg-white p-4"
+              loading="lazy"
+            />
+          </div>
+        </div>
+
+        <div>
+          <h2 class="text-3xl font-bold text-gray-900 mb-4">
+            Product Details
+          </h2>
+          <p class="text-gray-600 text-lg mb-6 leading-relaxed">
+            These cute animal top boxing pens combine playful character designs with reliable ballpoint writing. The
+            ABS plastic body, 0.5 mm writing width, and optional ink sizes make them ideal for school, gifting, and
+            promotional campaigns. KUKI pens supports custom logos, color matching, and display box packaging.
+          </p>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 mb-8">
+            {[
+              { label: "Material", value: "ABS plastic" },
+              { label: "Type", value: "Ballpoint pen" },
+              { label: "Writing Width", value: "0.5 mm" },
+              { label: "Ink Colors", value: "Black / Blue" },
+              { label: "Erasable", value: "No" },
+              { label: "Novelty", value: "Yes" },
+              { label: "Printing", value: "Digital printing" },
+              { label: "Logo", value: "Customer logo supported" },
+              { label: "Color", value: "Multiple colors" },
+              { label: "Usage", value: "Promotion / Business / School / Gift" },
+              { label: "Function", value: "Wholesale promotional pen" },
+              { label: "Ink Options", value: "0.5 / 0.7 / 1.0 mm" }
+            ].map((item) => (
+              <div class="bg-gray-50 p-4 rounded-lg border border-gray-100">
+                <div class="text-sm text-gray-500">{item.label}</div>
+                <div class="text-lg font-semibold text-gray-900">{item.value}</div>
+              </div>
+            ))}
+          </div>
+
+          <div class="flex flex-wrap gap-4">
+            <button class="header-get-quote-btn bg-blue-600 text-white px-8 py-3 rounded-md hover:bg-blue-700 transition-colors font-medium">
+              Request Quote
+            </button>
+            <a
+              href="/products/boxing-pens"
+              class="bg-gray-200 text-gray-800 px-8 py-3 rounded-md hover:bg-gray-300 transition-colors font-medium"
+            >
+              View Boxing Pens
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Ordering Details -->
+  <section class="py-16 bg-gray-50">
+    <div class="container mx-auto px-4">
+      <div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
+        <div class="bg-white p-6 rounded-2xl shadow-md">
+          <h3 class="text-xl font-semibold text-gray-900 mb-3">Order Basics</h3>
+          <ul class="space-y-2 text-gray-700">
+            <li class="flex items-center gap-2"><span class="font-medium">MOQ:</span> 3000 pcs</li>
+            <li class="flex items-center gap-2"><span class="font-medium">Sample:</span> 7 days</li>
+            <li class="flex items-center gap-2"><span class="font-medium">Delivery:</span> 35 days</li>
+            <li class="flex items-center gap-2"><span class="font-medium">Packing:</span> Display box</li>
+            <li class="flex items-center gap-2"><span class="font-medium">Selling Unit:</span> Single item</li>
+          </ul>
+        </div>
+        <div class="bg-white p-6 rounded-2xl shadow-md">
+          <h3 class="text-xl font-semibold text-gray-900 mb-3">Customization Options</h3>
+          <ul class="space-y-3 text-gray-700">
+            <li>Logo and graphic printing</li>
+            <li>Custom color matching</li>
+            <li>Sample-based and drawing-based customization</li>
+            <li>Retail-ready packaging support</li>
+          </ul>
+        </div>
+        <div class="bg-white p-6 rounded-2xl shadow-md">
+          <h3 class="text-xl font-semibold text-gray-900 mb-3">Product Gallery</h3>
+          <div class="grid grid-cols-3 gap-2">
+            {[
+              "https://res.cloudinary.com/dcfcz3rvj/image/upload/f_auto,q_auto/ali2/kf/Hccff39212ed9406f8ebaa7620f37d6c1L.jpg",
+              "https://res.cloudinary.com/dcfcz3rvj/image/upload/f_auto,q_auto/ali2/kf/H141dd74e0fa2466b8af345dbd7df8ae7m.jpg",
+              "https://res.cloudinary.com/dcfcz3rvj/image/upload/f_auto,q_auto/ali2/kf/H4b8d5efce5fe41ee81846408456ace09i.jpg"
+            ].map((img) => (
+              <div class="rounded-lg overflow-hidden bg-gray-50">
+                <img src={img} alt="Boxing pen photo" class="w-full h-20 object-contain bg-white p-2" loading="lazy" />
+              </div>
+            ))}
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Inquiry Form -->
+  <section class="py-16 bg-white">
+    <div class="container mx-auto px-4">
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-start">
+        <div>
+          <h2 class="text-3xl font-bold text-gray-900 mb-4">Request Pricing & Samples</h2>
+          <p class="text-gray-600 text-lg mb-6">
+            Tell us your target quantity, logo requirements, and packaging preferences. We will respond with a custom
+            quote and production timeline.
+          </p>
+          <div class="rounded-2xl overflow-hidden shadow-lg">
+            <img
+              src="https://res.cloudinary.com/dcfcz3rvj/image/upload/f_auto,q_auto/ali2/kf/H78d1821be4874bf59793061a167aa7cbM.jpg"
+              alt="Cute animal pen styles"
+              class="w-full h-64 object-contain bg-white p-4"
+            />
+          </div>
+        </div>
+        <div class="bg-gray-50 rounded-2xl shadow-xl p-6 md:p-8">
+          <InquiryForm showModal={false} renderModal={false} />
+        </div>
+      </div>
+    </div>
+  </section>
+</Layout>

@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+Sitemap: https://kukipens.com/sitemap.xml
+Host: kukipens.com

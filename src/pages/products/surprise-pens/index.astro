@@ -1,0 +1,154 @@
+---
+import Layout from '../../../layouts/Layout.astro';
+
+const products = [
+  {
+    name: 'Dreamy Girl Macaron-Colored Ice Cream Surprise Ballpoint Pen',
+    description:
+      'Ice-cream inspired surprise pen with a playful topper and 0.5 mm gel-ink writing for gifting, school kits, and promos.',
+    moq: '3000 pcs',
+    leadTime: '30-45 days',
+    model: 'Ballpoint Pen',
+    href: '/products/surprise-pens/dreamy-girl-macaron-ice-cream-surprise-pen',
+    image:
+      'https://res.cloudinary.com/dcfcz3rvj/image/upload/f_auto,q_auto/ali/kf/Hd6f1078c0d0b4b749cff87db05852660z.jpg',
+    gallery: [
+      'https://res.cloudinary.com/dcfcz3rvj/image/upload/f_auto,q_auto/ali/kf/Ha2f9d48b63e64b21a7b343fe8cceb84dn.jpg',
+      'https://res.cloudinary.com/dcfcz3rvj/image/upload/f_auto,q_auto/ali/kf/Hfed104e492f24e00878c38e0aaff9135i.jpg',
+      'https://res.cloudinary.com/dcfcz3rvj/image/upload/f_auto,q_auto/ali/kf/H6d51927efeac4752a9b699885d682dd0Z.jpg'
+    ],
+    tags: ['Ice cream topper', 'Anti-anxiety', 'Custom logo']
+  },
+  {
+    name: 'School Office Promotional Ballpoint Pen with Logo',
+    description:
+      'Classic promotional ballpoint pen with ABS body, 0.5 mm writing width, and digital logo printing for campaigns.',
+    moq: '3000 pcs',
+    leadTime: '35 days',
+    model: 'QN-P2203',
+    href: '/products/surprise-pens/school-office-promotional-ballpoint-pen',
+    image:
+      'https://res.cloudinary.com/dcfcz3rvj/image/upload/f_auto,q_auto/ali/kf/Hfded0ccf704a45fe90785ab04351dce5v.jpg',
+    gallery: [
+      'https://res.cloudinary.com/dcfcz3rvj/image/upload/f_auto,q_auto/ali/kf/Hef543ab46b184596959c949dff437dedW.jpg',
+      'https://res.cloudinary.com/dcfcz3rvj/image/upload/f_auto,q_auto/ali/kf/H6dc13357e6e443d3873d177defcb8a12I.jpg',
+      'https://res.cloudinary.com/dcfcz3rvj/image/upload/f_auto,q_auto/ali/kf/H3c89756b5333454c95516fb36d44a10bG.jpg'
+    ],
+    tags: ['ABS body', 'Digital printing', 'Custom logo']
+  }
+];
+---
+
+<Layout
+  title="Surprise Pens - KUKI pens"
+  description="Surprise pen collection from KUKI pens. Factory-direct stationery with customization options."
+>
+  <section class="bg-blue-600 text-white py-16">
+    <div class="container mx-auto px-4">
+      <p class="uppercase tracking-widest text-sm text-white/70 mb-3">Surprise Pens</p>
+      <h1 class="text-4xl font-bold mb-4">Surprise Pen Collection</h1>
+      <p class="text-lg max-w-3xl text-white/90">
+        Creative surprise pen designs for gifting, promotions, and school stationery ranges.
+      </p>
+    </div>
+  </section>
+
+  <section class="py-16 bg-white">
+    <div class="container mx-auto px-4">
+      <div class="bg-gray-50 rounded-2xl p-8 shadow-md flex flex-col md:flex-row items-center gap-8">
+        <img
+          src="https://res.cloudinary.com/dcfcz3rvj/image/upload/f_auto,q_auto/ali/kf/H453607bb2dc24765be5cfb99189d6493O.jpg"
+          alt="Surprise pen collection"
+          class="w-full md:w-1/2 h-64 object-contain bg-white p-4 rounded-xl"
+        />
+        <div>
+          <h2 class="text-2xl font-bold text-gray-900 mb-3">Catalog Available on Request</h2>
+          <p class="text-gray-600 mb-6">
+            We are updating this category with new surprise pen models. Contact us for the latest catalog and pricing.
+          </p>
+          <a
+            href="/contact"
+            class="inline-flex items-center bg-blue-600 text-white px-6 py-3 rounded-md hover:bg-blue-700 transition-colors font-medium"
+          >
+            Contact Us
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="py-16 bg-white">
+    <div class="container mx-auto px-4">
+      <div class="flex items-center justify-between mb-6">
+        <h2 class="text-2xl font-bold text-gray-900">Featured Surprise Pens</h2>
+        <button class="header-get-quote-btn text-blue-600 font-semibold hover:text-blue-800 transition-colors">
+          Request a Quote
+        </button>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-8">
+        {products.map((product) => (
+          <article class="bg-white rounded-2xl border border-gray-100 shadow-lg overflow-hidden flex flex-col">
+            <img
+              src={product.image}
+              alt={product.name}
+              class="w-full h-60 object-contain bg-white p-4"
+              loading="lazy"
+            />
+            <div class="p-6 flex flex-col gap-4 flex-grow">
+              <div>
+                <h3 class="text-xl font-semibold text-gray-900 mb-2">{product.name}</h3>
+                <p class="text-gray-600">{product.description}</p>
+              </div>
+              <div class="flex flex-wrap gap-2">
+                {product.tags.map((tag) => (
+                  <span class="text-xs font-semibold uppercase tracking-wide bg-blue-50 text-blue-700 px-3 py-1 rounded-full">
+                    {tag}
+                  </span>
+                ))}
+              </div>
+              <div class="grid grid-cols-2 gap-3 text-sm text-gray-700">
+                <div>
+                  <span class="block text-gray-500">MOQ</span>
+                  <span class="font-semibold">{product.moq}</span>
+                </div>
+                <div>
+                  <span class="block text-gray-500">Lead time</span>
+                  <span class="font-semibold">{product.leadTime}</span>
+                </div>
+                <div>
+                  <span class="block text-gray-500">Model</span>
+                  <span class="font-semibold">{product.model}</span>
+                </div>
+              </div>
+              <div class="grid grid-cols-3 gap-2">
+                {product.gallery.map((img) => (
+                  <img
+                    src={img}
+                    alt={`${product.name} detail`}
+                    class="h-20 w-full object-contain bg-white p-2 rounded-lg"
+                    loading="lazy"
+                  />
+                ))}
+              </div>
+              <div class="mt-auto flex flex-wrap gap-3">
+                <a
+                  href={product.href}
+                  class="bg-blue-600 text-white px-5 py-2 rounded-md hover:bg-blue-700 transition-colors font-medium"
+                >
+                  View Details
+                </a>
+                <a
+                  href="/contact"
+                  class="bg-gray-100 text-gray-800 px-5 py-2 rounded-md hover:bg-gray-200 transition-colors font-medium"
+                >
+                  Ask for Catalog
+                </a>
+              </div>
+            </div>
+          </article>
+        ))}
+      </div>
+    </div>
+  </section>
+</Layout>

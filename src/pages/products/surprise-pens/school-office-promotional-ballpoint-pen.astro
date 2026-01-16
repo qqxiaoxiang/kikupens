@@ -1,0 +1,179 @@
+---
+import Layout from '../../../layouts/Layout.astro';
+import InquiryForm from '../../../components/InquiryForm.astro';
+
+const images = [
+  'https://res.cloudinary.com/dcfcz3rvj/image/upload/f_auto,q_auto/ali/kf/Hfded0ccf704a45fe90785ab04351dce5v.jpg',
+  'https://res.cloudinary.com/dcfcz3rvj/image/upload/f_auto,q_auto/ali/kf/Hef543ab46b184596959c949dff437dedW.jpg',
+  'https://res.cloudinary.com/dcfcz3rvj/image/upload/f_auto,q_auto/ali/kf/H6dc13357e6e443d3873d177defcb8a12I.jpg',
+  'https://res.cloudinary.com/dcfcz3rvj/image/upload/f_auto,q_auto/ali/kf/H3c89756b5333454c95516fb36d44a10bG.jpg',
+  'https://res.cloudinary.com/dcfcz3rvj/image/upload/f_auto,q_auto/ali/kf/H655fc805f4854acaaa2bbfe127f5dd47z.jpg',
+  'https://res.cloudinary.com/dcfcz3rvj/image/upload/f_auto,q_auto/ali/kf/H43f6649024d74184b99a405972b853d3N.jpg'
+];
+---
+
+<Layout
+  title="School Office Promotional Ballpoint Pens With Logo - KUKI pens"
+  description="School office promotional ballpoint pen with ABS body, 0.5 mm writing width, and digital logo printing for branded giveaways."
+>
+  <!-- Hero -->
+  <section class="relative w-full h-[55vh] min-h-[460px] overflow-hidden">
+    <img
+      src={images[0]}
+      alt="School office promotional ballpoint pen"
+      class="absolute inset-0 w-full h-full object-contain bg-slate-900 object-center"
+    />
+    <div class="absolute inset-0 bg-gradient-to-t from-black/75 via-black/35 to-transparent flex items-end">
+      <div class="container mx-auto px-4 py-16 text-white">
+        <p class="uppercase tracking-widest text-sm text-white/70 mb-3">Surprise Pens</p>
+        <h1 class="text-4xl md:text-5xl font-bold mb-4">
+          School Office Promotional Ballpoint Pens With Logo High Quality Custom Pen
+        </h1>
+        <p class="text-lg md:text-xl max-w-3xl text-white/90">
+          Reliable ABS ballpoint pens for school, office, and promotional use with clean 0.5 mm writing and custom
+          logo printing.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Product Overview -->
+  <section class="py-16 bg-white">
+    <div class="container mx-auto px-4">
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-start">
+        <div>
+          <div class="grid grid-cols-2 gap-4 mb-6">
+            {images.slice(0, 4).map((img) => (
+              <div class="rounded-xl overflow-hidden shadow-md bg-gray-50">
+                <img
+                  src={img}
+                  alt="Promotional ballpoint pen detail"
+                  class="w-full h-48 object-contain bg-white p-3"
+                  loading="lazy"
+                />
+              </div>
+            ))}
+          </div>
+          <div class="rounded-2xl overflow-hidden shadow-xl">
+            <img
+              src={images[4]}
+              alt="Promotional ballpoint pen closeup"
+              class="w-full h-72 object-contain bg-white p-4"
+              loading="lazy"
+            />
+          </div>
+        </div>
+
+        <div>
+          <h2 class="text-3xl font-bold text-gray-900 mb-4">Product Highlights</h2>
+          <p class="text-gray-600 text-lg mb-6 leading-relaxed">
+            A dependable promotional ballpoint pen built for high-volume branding. The ABS body keeps it durable and
+            lightweight, while the 0.5 mm writing width delivers smooth, consistent lines. Ideal for school supplies,
+            office giveaways, and trade show handouts.
+          </p>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 mb-8">
+            {[
+              { label: 'Material', value: 'ABS' },
+              { label: 'Type', value: 'Ballpoint pen' },
+              { label: 'Writing Width', value: '0.5 mm' },
+              { label: 'Ink Color', value: 'Black / Blue' },
+              { label: 'Printing', value: 'Digital printing' },
+              { label: 'Logo', value: "Customer's logo" },
+              { label: 'Use', value: 'Office & School Pen' },
+              { label: 'Novelty', value: 'Yes' },
+              { label: 'Model', value: 'QN-P2203' },
+              { label: 'MOQ', value: '3000 pcs' },
+              { label: 'Lead Time', value: '35 days' },
+              { label: 'Sample', value: '7 days' },
+              { label: 'Origin', value: 'Zhejiang, China' }
+            ].map((item) => (
+              <div class="bg-gray-50 p-4 rounded-lg border border-gray-100">
+                <div class="text-sm text-gray-500">{item.label}</div>
+                <div class="text-lg font-semibold text-gray-900">{item.value}</div>
+              </div>
+            ))}
+          </div>
+
+          <div class="flex flex-wrap gap-4">
+            <button class="header-get-quote-btn bg-blue-600 text-white px-8 py-3 rounded-md hover:bg-blue-700 transition-colors font-medium">
+              Request Quote
+            </button>
+            <a
+              href="/products/surprise-pens"
+              class="bg-gray-200 text-gray-800 px-8 py-3 rounded-md hover:bg-gray-300 transition-colors font-medium"
+            >
+              Back to Surprise Pens
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Ordering Details -->
+  <section class="py-16 bg-gray-50">
+    <div class="container mx-auto px-4">
+      <div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
+        <div class="bg-white p-6 rounded-2xl shadow-md">
+          <h3 class="text-xl font-semibold text-gray-900 mb-3">Order Basics</h3>
+          <ul class="space-y-2 text-gray-700">
+            <li class="flex items-center gap-2"><span class="font-medium">MOQ:</span> 3000 pcs</li>
+            <li class="flex items-center gap-2"><span class="font-medium">Lead time:</span> 35 days</li>
+            <li class="flex items-center gap-2"><span class="font-medium">Writing width:</span> 0.5 mm</li>
+            <li class="flex items-center gap-2"><span class="font-medium">Ink colors:</span> Black / Blue</li>
+          </ul>
+        </div>
+        <div class="bg-white p-6 rounded-2xl shadow-md">
+          <h3 class="text-xl font-semibold text-gray-900 mb-3">Customization Options</h3>
+          <ul class="space-y-3 text-gray-700">
+            <li>Digital logo printing on barrel</li>
+            <li>Multiple color options available</li>
+            <li>Sample-based or drawing-based customization</li>
+            <li>Display box packaging support</li>
+          </ul>
+        </div>
+        <div class="bg-white p-6 rounded-2xl shadow-md">
+          <h3 class="text-xl font-semibold text-gray-900 mb-3">Product Gallery</h3>
+          <div class="grid grid-cols-3 gap-2">
+            {images.slice(1, 4).map((img) => (
+              <div class="rounded-lg overflow-hidden bg-gray-50">
+                <img
+                  src={img}
+                  alt="Promotional ballpoint pen photo"
+                  class="w-full h-20 object-contain bg-white p-2"
+                  loading="lazy"
+                />
+              </div>
+            ))}
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Inquiry Form -->
+  <section class="py-16 bg-white">
+    <div class="container mx-auto px-4">
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-start">
+        <div>
+          <h2 class="text-3xl font-bold text-gray-900 mb-4">Request Pricing & Samples</h2>
+          <p class="text-gray-600 text-lg mb-6">
+            Share your required quantity, logo placement, and preferred colors. We will respond with a quotation and
+            sampling timeline.
+          </p>
+          <div class="rounded-2xl overflow-hidden shadow-lg">
+            <img
+              src={images[5]}
+              alt="Promotional ballpoint pen detail"
+              class="w-full h-64 object-contain bg-white p-4"
+            />
+          </div>
+        </div>
+        <div class="bg-gray-50 rounded-2xl shadow-xl p-6 md:p-8">
+          <InquiryForm showModal={false} renderModal={false} />
+        </div>
+      </div>
+    </div>
+  </section>
+</Layout>

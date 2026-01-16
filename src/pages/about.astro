@@ -1,0 +1,172 @@
+---
+import Layout from '../layouts/Layout.astro';
+---
+
+<Layout title="About Us - KUKI pens" description="Learn about KUKI pens, our factory strength, production capability, and commitment to quality stationery.">
+  <!-- Hero Banner -->
+  <section class="relative w-full h-[50vh] min-h-[420px] overflow-hidden">
+    <img
+      src="https://res.cloudinary.com/dcfcz3rvj/image/upload/f_auto,q_auto/ali2/kf/Hb5a0f3387f364015a555bc1fa7e9ef15e.jpg"
+      alt="KUKI pens factory exterior"
+      class="absolute inset-0 w-full h-full object-cover object-center"
+    />
+    <div class="absolute inset-0 bg-gradient-to-t from-black/70 via-black/30 to-transparent flex items-end">
+      <div class="container mx-auto px-4 py-16 text-white">
+        <p class="uppercase tracking-widest text-sm text-white/70 mb-3">About KUKI pens</p>
+        <h1 class="text-4xl md:text-5xl font-bold mb-4">A modern stationery factory built for scale and quality</h1>
+        <p class="text-lg md:text-xl max-w-3xl text-white/90">
+          We craft creative, reliable stationery with precision manufacturing and a dedicated technical team.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Company Overview -->
+  <section class="py-20 bg-white">
+    <div class="container mx-auto px-4">
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+        <div>
+          <h2 class="text-3xl font-bold text-gray-900 mb-6">Who We Are</h2>
+          <p class="text-gray-600 mb-6 text-lg leading-relaxed">
+            KUKI pens operates more than 5,000 square meters of workshops and runs a production system built for
+            consistency and scale. With over 20 international advanced large-scale machines, more than 30 medium-sized
+            compression molding machines, and over 30 glue spraying machines, we deliver dependable output without
+            compromising quality.
+          </p>
+          <p class="text-gray-600 mb-8 text-lg leading-relaxed">
+            Our core technical team of more than 10 experts tackles industry challenges and continuously improves
+            materials and processes. Over 200 staff members power daily production, bringing high-quality stationery
+            to the market at a steady pace.
+          </p>
+          <div class="grid grid-cols-2 gap-4">
+            {[
+              { number: "5,000+ sqm", label: "Workshop Area" },
+              { number: "200+", label: "Skilled Staff" },
+              { number: "20+", label: "Large-Scale Machines" },
+              { number: "60+", label: "Molding + Spraying Units" }
+            ].map((stat) => (
+              <div class="bg-gray-50 p-5 rounded-lg shadow-sm border border-gray-100">
+                <div class="text-2xl font-bold text-gray-900 mb-2">{stat.number}</div>
+                <p class="text-gray-600">{stat.label}</p>
+              </div>
+            ))}
+          </div>
+        </div>
+        <div class="rounded-2xl overflow-hidden shadow-xl">
+          <img
+            src="https://res.cloudinary.com/dcfcz3rvj/image/upload/f_auto,q_auto/ali//@sc02/kf/Hb1b4984c3ce14e05a04c9c0ecd79446aY.jpg?hasNWGrade=1"
+            alt="KUKI pens production floor"
+            class="w-full h-auto object-cover"
+          />
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Facility Highlights -->
+  <section class="py-20 bg-gray-50">
+    <div class="container mx-auto px-4">
+      <div class="flex flex-col md:flex-row md:items-end md:justify-between gap-6 mb-10">
+        <div>
+          <h2 class="text-3xl font-bold text-gray-900">Facility Highlights</h2>
+          <p class="text-gray-600 text-lg mt-3 max-w-2xl">
+            From molding to finishing, our facility is organized for efficiency, quality control, and safe handling.
+          </p>
+        </div>
+      </div>
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+        <div class="rounded-2xl overflow-hidden shadow-lg bg-white">
+          <img
+            src="https://res.cloudinary.com/dcfcz3rvj/image/upload/f_auto,q_auto/ali2/kf/Ha7ba41d001e8484a951ecd30b7adff4aj.jpg"
+            alt="Warehouse and showroom"
+            class="w-full h-64 object-cover"
+          />
+          <div class="p-6">
+            <h3 class="text-xl font-semibold text-gray-900 mb-2">Warehouse and Showroom</h3>
+            <p class="text-gray-600">
+              Organized storage and a bright showroom help us ship quickly and present products with clarity.
+            </p>
+          </div>
+        </div>
+        <div class="rounded-2xl overflow-hidden shadow-lg bg-white">
+          <img
+            src="https://res.cloudinary.com/dcfcz3rvj/image/upload/f_auto,q_auto/ali2/kf/H340e90ea58644d0ead4dd84349498298f.jpg"
+            alt="Stationery product lineup"
+            class="w-full h-64 object-cover"
+          />
+          <div class="p-6">
+            <h3 class="text-xl font-semibold text-gray-900 mb-2">Product Combination</h3>
+            <p class="text-gray-600">
+              A diverse lineup of creative stationery designed to balance playfulness, durability, and usability.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Certification -->
+  <section class="py-20 bg-white">
+    <div class="container mx-auto px-4">
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+        <div>
+          <h2 class="text-3xl font-bold text-gray-900 mb-6">Quality and Certification</h2>
+          <p class="text-gray-600 mb-6 text-lg leading-relaxed">
+            We maintain strict production standards and verification procedures so every batch meets quality targets.
+            From incoming materials to final packaging, inspection checkpoints protect product consistency.
+          </p>
+          <ul class="space-y-4 text-gray-700 text-lg">
+            {[
+              "Process-level inspections across each production stage",
+              "Consistent material control and testing",
+              "Clear documentation for product traceability",
+              "Continuous improvement driven by our technical team"
+            ].map((item) => (
+              <li class="flex items-start">
+                <svg class="w-6 h-6 text-blue-600 mr-3 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+                </svg>
+                <span>{item}</span>
+              </li>
+            ))}
+          </ul>
+        </div>
+        <div class="rounded-2xl overflow-hidden shadow-xl bg-gray-50 p-6">
+          <img
+            src="https://res.cloudinary.com/dcfcz3rvj/image/upload/f_auto,q_auto/ali2/kf/Hef44cbb11a094481bb82d38656745d49W.jpg"
+            alt="KUKI pens certification"
+            class="w-full h-auto object-contain"
+          />
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Factory Image Callout -->
+  <section class="py-20 bg-gray-900 text-white">
+    <div class="container mx-auto px-4">
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+        <div class="rounded-2xl overflow-hidden shadow-2xl">
+          <img
+            src="https://res.cloudinary.com/dcfcz3rvj/image/upload/f_auto,q_auto/ali2/kf/Hb5a0f3387f364015a555bc1fa7e9ef15e.jpg"
+            alt="KUKI pens factory production building"
+            class="w-full h-full object-cover"
+          />
+        </div>
+        <div>
+          <h2 class="text-3xl font-bold mb-6">Built for Long-Term Partnership</h2>
+          <p class="text-white/80 text-lg leading-relaxed mb-6">
+            Our integrated production system gives us control over timelines, consistency, and customization. We work
+            closely with partners to ensure product details, packaging, and schedules match market needs.
+          </p>
+          <a
+            href="/contact"
+            class="inline-flex items-center bg-white text-gray-900 px-6 py-3 rounded-md font-semibold hover:bg-gray-100 transition-colors"
+          >
+            Contact Our Team
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+</Layout>

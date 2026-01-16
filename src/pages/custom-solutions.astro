@@ -1,0 +1,198 @@
+---
+import Layout from '../layouts/Layout.astro';
+import InquiryForm from '../components/InquiryForm.astro';
+---
+
+<Layout title="Custom Pens - KUKI pens" description="Factory-direct custom pen manufacturing with flexible materials, branding, and packaging options.">
+  <!-- Hero -->
+  <section class="relative w-full h-[50vh] min-h-[420px] overflow-hidden">
+    <img
+      src="https://res.cloudinary.com/dcfcz3rvj/image/upload/f_auto,q_auto/ali2/kf/H340e90ea58644d0ead4dd84349498298f.jpg"
+      alt="KUKI pens product lineup"
+      class="absolute inset-0 w-full h-full object-cover object-center"
+    />
+    <div class="absolute inset-0 bg-gradient-to-t from-black/70 via-black/30 to-transparent flex items-end">
+      <div class="container mx-auto px-4 py-16 text-white">
+        <p class="uppercase tracking-widest text-sm text-white/70 mb-3">Custom Pens</p>
+        <h1 class="text-4xl md:text-5xl font-bold mb-4">Factory-direct pen customization</h1>
+        <p class="text-lg md:text-xl max-w-3xl text-white/90">
+          We are a stationery factory that accepts custom pen projects, from branding to packaging.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Why Custom With Us -->
+  <section class="py-20 bg-white">
+    <div class="container mx-auto px-4">
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+        <div>
+          <h2 class="text-3xl font-bold text-gray-900 mb-6">Built for Scale and Consistency</h2>
+          <p class="text-gray-600 mb-6 text-lg leading-relaxed">
+            KUKI pens operates a modern factory with more than 5,000 square meters of workshops. Our production lines
+            include large-scale equipment, compression molding machines, and glue spraying machines to deliver stable
+            quality at volume.
+          </p>
+          <p class="text-gray-600 mb-8 text-lg leading-relaxed">
+            With a dedicated technical team and 200+ staff members, we manage timelines, quality control, and
+            customization details for long-term brand partners.
+          </p>
+          <div class="grid grid-cols-2 gap-4">
+            {[
+              { number: "5,000+ sqm", label: "Workshop Area" },
+              { number: "200+", label: "Production Staff" },
+              { number: "60+", label: "Key Machines" },
+              { number: "10+", label: "Technical Experts" }
+            ].map((stat) => (
+              <div class="bg-gray-50 p-5 rounded-lg shadow-sm border border-gray-100">
+                <div class="text-2xl font-bold text-gray-900 mb-2">{stat.number}</div>
+                <p class="text-gray-600">{stat.label}</p>
+              </div>
+            ))}
+          </div>
+        </div>
+        <div class="rounded-2xl overflow-hidden shadow-xl">
+          <img
+            src="https://res.cloudinary.com/dcfcz3rvj/image/upload/f_auto,q_auto/ali//@sc02/kf/Hb1b4984c3ce14e05a04c9c0ecd79446aY.jpg?hasNWGrade=1"
+            alt="KUKI pens factory workshop"
+            class="w-full h-auto object-cover"
+          />
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Customization Process -->
+  <section class="py-20 bg-gray-50">
+    <div class="container mx-auto px-4">
+      <h2 class="text-3xl font-bold text-center text-gray-900 mb-12">Our Customization Process</h2>
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+        <div class="space-y-6">
+          {[
+            { step: "1", title: "Project Brief", description: "Share target market, quantities, and design goals." },
+            { step: "2", title: "Design & Materials", description: "Confirm barrel materials, colors, ink type, and logo placement." },
+            { step: "3", title: "Sample Approval", description: "We create samples for review before mass production." },
+            { step: "4", title: "Production & QC", description: "Full-scale production with in-process inspection." },
+            { step: "5", title: "Packaging & Delivery", description: "Custom packaging and reliable export logistics." }
+          ].map((item) => (
+            <div class="flex items-start space-x-4">
+              <div class="bg-blue-600 text-white w-9 h-9 rounded-full flex items-center justify-center flex-shrink-0 font-bold text-sm">
+                {item.step}
+              </div>
+              <div>
+                <h3 class="text-lg font-semibold text-gray-900 mb-1">{item.title}</h3>
+                <p class="text-gray-600">{item.description}</p>
+              </div>
+            </div>
+          ))}
+        </div>
+        <div class="rounded-2xl overflow-hidden shadow-xl bg-white">
+          <img
+            src="https://res.cloudinary.com/dcfcz3rvj/image/upload/f_auto,q_auto/ali2/kf/Ha7ba41d001e8484a951ecd30b7adff4aj.jpg"
+            alt="KUKI pens warehouse and showroom"
+            class="w-full h-72 object-cover"
+          />
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Customization Options -->
+  <section class="py-20 bg-white">
+    <div class="container mx-auto px-4">
+      <h2 class="text-3xl font-bold text-center text-gray-900 mb-12">Customization Options</h2>
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+        {[
+          {
+            title: "Materials & Body",
+            desc: "Choose plastic, silicone, or mixed materials for grip and durability.",
+            items: ["Matte or glossy finishes", "Soft-touch grips", "Durable clip options"]
+          },
+          {
+            title: "Ink & Writing",
+            desc: "Match ink performance to your market requirements.",
+            items: ["Smooth gel or ballpoint", "Multiple ink colors", "Refillable options"]
+          },
+          {
+            title: "Branding",
+            desc: "Make your logo and message stand out.",
+            items: ["Logo printing", "Custom patterns", "Brand color matching"]
+          },
+          {
+            title: "Packaging",
+            desc: "Ready for retail, gifting, or bulk distribution.",
+            items: ["Custom boxes or sets", "Labeling and inserts", "Barcode support"]
+          },
+          {
+            title: "Collections",
+            desc: "Create series for seasonal or themed launches.",
+            items: ["Holiday collections", "School bundles", "Corporate gifts"]
+          },
+          {
+            title: "Lead Time",
+            desc: "Flexible scheduling based on volume and complexity.",
+            items: ["Sample timeline alignment", "Batch production planning", "Export-ready delivery"]
+          }
+        ].map((option) => (
+          <div class="bg-gray-50 p-8 rounded-2xl shadow-md hover:shadow-lg transition-shadow">
+            <h3 class="text-xl font-semibold text-gray-900 mb-3">{option.title}</h3>
+            <p class="text-gray-600 mb-4">{option.desc}</p>
+            <ul class="space-y-2 text-gray-700">
+              {option.items.map((item) => (
+                <li class="flex items-center">
+                  <svg class="w-2.5 h-2.5 text-blue-600 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+                  </svg>
+                  {item}
+                </li>
+              ))}
+            </ul>
+          </div>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <!-- Inquiry Form -->
+  <section class="py-20 bg-gray-50">
+    <div class="container mx-auto px-4">
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-start">
+        <div>
+          <h2 class="text-3xl font-bold text-gray-900 mb-4">Send Your Custom Request</h2>
+          <p class="text-gray-600 text-lg mb-6">
+            Share your project details, target quantity, and delivery timeline. Our team will respond quickly with
+            sample options and pricing guidance.
+          </p>
+          <div class="rounded-2xl overflow-hidden shadow-lg">
+            <img
+              src="https://res.cloudinary.com/dcfcz3rvj/image/upload/f_auto,q_auto/ali2/kf/Hef44cbb11a094481bb82d38656745d49W.jpg"
+              alt="KUKI pens certification"
+              class="w-full h-64 object-cover"
+            />
+          </div>
+        </div>
+        <div class="bg-white rounded-2xl shadow-xl p-6 md:p-8">
+          <InquiryForm showModal={false} renderModal={false} />
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="py-16 bg-blue-600 text-white">
+    <div class="container mx-auto px-4 flex flex-col md:flex-row items-center justify-between gap-6">
+      <div>
+        <h2 class="text-3xl font-bold mb-2">Speak directly with Bob</h2>
+        <p class="text-white/80 text-lg">WhatsApp: +86 184 7746 8950</p>
+      </div>
+      <a
+        href="https://wa.me/8618477468950"
+        target="_blank"
+        rel="noopener noreferrer"
+        class="bg-white text-blue-600 px-8 py-3 rounded-md hover:bg-gray-100 transition-colors text-lg font-semibold"
+      >
+        Chat on WhatsApp
+      </a>
+    </div>
+  </section>
+</Layout>

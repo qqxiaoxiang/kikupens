@@ -1,0 +1,151 @@
+---
+import Layout from '../../../layouts/Layout.astro';
+
+const products = [
+  {
+    name: "Christmas-Themed Animal-Shaped Plastic Logo Pen Children's Holiday Gifts Hot Selling Toys",
+    description:
+      'Holiday-ready plastic ballpoint pen with animal styling and custom logo options for seasonal promotions.',
+    moq: '500 pcs',
+    leadTime: '7 days',
+    model: 'Qn-T2201',
+    href: '/products/spinner-pens/christmas-themed-animal-shaped-plastic-logo-pen',
+    image: 'https://res.cloudinary.com/dcfcz3rvj/image/upload/f_auto,q_auto/ali2/kf/H7f42c7c5637b4beab6825f9e4a19e3fdQ.png',
+    gallery: [
+      'https://res.cloudinary.com/dcfcz3rvj/image/upload/f_auto,q_auto/ali2/kf/H3759459d89e0416caa98c2d204cd5b871.png',
+      'https://res.cloudinary.com/dcfcz3rvj/image/upload/f_auto,q_auto/ali2/kf/Ha717ab0e49be4cb78aabc75f7d4cb465H.png',
+      'https://res.cloudinary.com/dcfcz3rvj/image/upload/f_auto,q_auto/ali2/kf/H296fd6bb5d67468ba8765e130f8674ce6.png'
+    ],
+    tags: ['Animal-shaped', 'Custom logo', 'Holiday gift']
+  }
+];
+---
+
+<Layout
+  title="Spinner Pens - KUKI pens"
+  description="Spinner pen collection from KUKI pens. Factory-direct stationery with customization options."
+>
+  <section class="relative bg-blue-700 text-white py-16 overflow-hidden">
+    <img
+      src="https://res.cloudinary.com/dcfcz3rvj/image/upload/f_auto,q_auto/ali2/kf/H7f42c7c5637b4beab6825f9e4a19e3fdQ.png"
+      alt="Spinner pens collection"
+      class="absolute inset-0 w-full h-full object-contain bg-blue-900/60 opacity-25"
+    />
+    <div class="absolute inset-0 bg-gradient-to-r from-blue-900/80 via-blue-800/40 to-transparent"></div>
+    <div class="container mx-auto px-4">
+      <p class="uppercase tracking-widest text-sm text-white/70 mb-3">Spinner Pens</p>
+      <h1 class="text-4xl font-bold mb-4">Spinner Pen Collection</h1>
+      <p class="text-lg max-w-3xl text-white/90">
+        Holiday-ready spinner pen designs for seasonal promotions, custom logo gifts, and school giveaways.
+      </p>
+    </div>
+  </section>
+
+  <section class="py-16 bg-white">
+    <div class="container mx-auto px-4">
+      <div class="grid grid-cols-1 lg:grid-cols-3 gap-8 mb-12">
+        <div class="bg-gray-50 rounded-2xl p-6 shadow-md">
+          <h2 class="text-xl font-semibold text-gray-900 mb-3">Category Snapshot</h2>
+          <ul class="space-y-2 text-gray-700">
+            <li>Animal-shaped toppers with holiday-friendly styling</li>
+            <li>Plastic bodies designed for promotional use</li>
+            <li>Custom logo printing for seasonal campaigns</li>
+            <li>MOQ starts from 500 pcs</li>
+            <li>Standard lead time: 7 days</li>
+          </ul>
+        </div>
+        <div class="lg:col-span-2 bg-gray-50 rounded-2xl p-6 shadow-md flex flex-col md:flex-row items-center gap-6">
+          <img
+            src="https://res.cloudinary.com/dcfcz3rvj/image/upload/f_auto,q_auto/ali2/kf/H8416f08e4cd24ef5bcb425508a749a9ec.png"
+            alt="Spinner pen assortment"
+            class="w-full md:w-1/2 h-56 object-contain bg-white p-3 rounded-xl"
+          />
+          <div>
+            <h3 class="text-2xl font-bold text-gray-900 mb-3">Catalog Available on Request</h3>
+            <p class="text-gray-600 mb-5">
+              We are expanding the spinner pen lineup with new holiday animal designs. Contact us for the latest
+              catalog, pricing, and branding options.
+            </p>
+            <a
+              href="/contact"
+              class="inline-flex items-center bg-blue-600 text-white px-6 py-3 rounded-md hover:bg-blue-700 transition-colors font-medium"
+            >
+              Contact Us
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <div class="flex items-center justify-between mb-6">
+        <h2 class="text-2xl font-bold text-gray-900">Featured Spinner Pens</h2>
+        <button class="header-get-quote-btn text-blue-600 font-semibold hover:text-blue-800 transition-colors">
+          Request a Quote
+        </button>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-8">
+        {products.map((product) => (
+          <article class="bg-white rounded-2xl border border-gray-100 shadow-lg overflow-hidden flex flex-col">
+            <img
+              src={product.image}
+              alt={product.name}
+              class="w-full h-60 object-contain bg-white p-4"
+              loading="lazy"
+            />
+            <div class="p-6 flex flex-col gap-4 flex-grow">
+              <div>
+                <h3 class="text-xl font-semibold text-gray-900 mb-2">{product.name}</h3>
+                <p class="text-gray-600">{product.description}</p>
+              </div>
+              <div class="flex flex-wrap gap-2">
+                {product.tags.map((tag) => (
+                  <span class="text-xs font-semibold uppercase tracking-wide bg-blue-50 text-blue-700 px-3 py-1 rounded-full">
+                    {tag}
+                  </span>
+                ))}
+              </div>
+              <div class="grid grid-cols-2 gap-3 text-sm text-gray-700">
+                <div>
+                  <span class="block text-gray-500">MOQ</span>
+                  <span class="font-semibold">{product.moq}</span>
+                </div>
+                <div>
+                  <span class="block text-gray-500">Lead time</span>
+                  <span class="font-semibold">{product.leadTime}</span>
+                </div>
+                <div>
+                  <span class="block text-gray-500">Model</span>
+                  <span class="font-semibold">{product.model}</span>
+                </div>
+              </div>
+              <div class="grid grid-cols-3 gap-2">
+                {product.gallery.map((img) => (
+                  <img
+                    src={img}
+                    alt={`${product.name} detail`}
+                    class="h-20 w-full object-contain bg-white p-2 rounded-lg"
+                    loading="lazy"
+                  />
+                ))}
+              </div>
+              <div class="mt-auto flex flex-wrap gap-3">
+                <a
+                  href={product.href}
+                  class="bg-blue-600 text-white px-5 py-2 rounded-md hover:bg-blue-700 transition-colors font-medium"
+                >
+                  View Details
+                </a>
+                <a
+                  href="/contact"
+                  class="bg-gray-100 text-gray-800 px-5 py-2 rounded-md hover:bg-gray-200 transition-colors font-medium"
+                >
+                  Ask for Catalog
+                </a>
+              </div>
+            </div>
+          </article>
+        ))}
+      </div>
+    </div>
+  </section>
+</Layout>

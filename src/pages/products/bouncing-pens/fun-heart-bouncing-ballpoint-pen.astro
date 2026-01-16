@@ -1,0 +1,178 @@
+---
+import Layout from '../../../layouts/Layout.astro';
+import InquiryForm from '../../../components/InquiryForm.astro';
+
+const images = [
+  'https://res.cloudinary.com/dcfcz3rvj/image/upload/f_auto,q_auto/ali/kf/H9424257d139644d480814d3138912d01S.jpg',
+  'https://res.cloudinary.com/dcfcz3rvj/image/upload/f_auto,q_auto/ali/kf/Ha91e1f11de474d07a3564f3743b9f1e28.jpg',
+  'https://res.cloudinary.com/dcfcz3rvj/image/upload/f_auto,q_auto/ali/kf/H0f53979d44734b3c90b487fa3f8256cfQ.jpg',
+  'https://res.cloudinary.com/dcfcz3rvj/image/upload/f_auto,q_auto/ali/kf/H30ea8e8891564d53ac4565831b037b78H.jpg',
+  'https://res.cloudinary.com/dcfcz3rvj/image/upload/f_auto,q_auto/ali/kf/Ha34bdfbed4e948e7a570c698aa368ddbx.jpg',
+  'https://res.cloudinary.com/dcfcz3rvj/image/upload/f_auto,q_auto/ali/kf/Hfdb98f5b16414d80a0dbaee519cc4f039.jpg'
+];
+---
+
+<Layout
+  title="Fun Heart Bouncing Ballpoint Pen - KUKI pens"
+  description="Creative heart bouncing gel pen with 0.5 mm writing width, stress relief play value, and custom logo printing."
+>
+  <!-- Hero -->
+  <section class="relative w-full h-[55vh] min-h-[460px] overflow-hidden">
+    <img
+      src={images[0]}
+      alt="Fun heart bouncing ballpoint pen"
+      class="absolute inset-0 w-full h-full object-contain bg-slate-900 object-center"
+    />
+    <div class="absolute inset-0 bg-gradient-to-t from-black/75 via-black/35 to-transparent flex items-end">
+      <div class="container mx-auto px-4 py-16 text-white">
+        <p class="uppercase tracking-widest text-sm text-white/70 mb-3">Bouncing Pens</p>
+        <h1 class="text-4xl md:text-5xl font-bold mb-4">
+          Wholesale Children’s Creative Stationery Fun Heart Bouncing Ballpoint Pen
+        </h1>
+        <p class="text-lg md:text-xl max-w-3xl text-white/90">
+          A playful heart topper that bounces for stress relief while keeping smooth 0.5 mm gel ink writing for
+          classroom use, giveaways, and novelty gift sets.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Product Overview -->
+  <section class="py-16 bg-white">
+    <div class="container mx-auto px-4">
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-start">
+        <div>
+          <div class="grid grid-cols-2 gap-4 mb-6">
+            {images.slice(0, 4).map((img) => (
+              <div class="rounded-xl overflow-hidden shadow-md bg-gray-50">
+                <img
+                  src={img}
+                  alt="Heart bouncing pen detail"
+                  class="w-full h-48 object-contain bg-white p-3"
+                  loading="lazy"
+                />
+              </div>
+            ))}
+          </div>
+          <div class="rounded-2xl overflow-hidden shadow-xl">
+            <img
+              src={images[4]}
+              alt="Heart bouncing pen closeup"
+              class="w-full h-72 object-contain bg-white p-4"
+              loading="lazy"
+            />
+          </div>
+        </div>
+
+        <div>
+          <h2 class="text-3xl font-bold text-gray-900 mb-4">Product Highlights</h2>
+          <p class="text-gray-600 text-lg mb-6 leading-relaxed">
+            This heart bouncing pen combines playful motion with everyday writing performance. The plastic body keeps
+            it lightweight, while a 0.5 mm gel refill delivers clean lines. It is a strong fit for promotional
+            stationery, student prizes, and stress relief gifting.
+          </p>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 mb-8">
+            {[
+              { label: 'Material', value: 'Plastic' },
+              { label: 'Type', value: 'Gel pen' },
+              { label: 'Writing Width', value: '0.5 mm' },
+              { label: 'Ink Color', value: 'Red / Blue / Black' },
+              { label: 'Ink Type', value: 'Gel-ink' },
+              { label: 'Ink Feature', value: 'Normal' },
+              { label: 'Logo', value: 'Customized acceptable' },
+              { label: 'Use', value: 'Office & School Pen' },
+              { label: 'Style', value: 'Lovely' },
+              { label: 'MOQ', value: '3000 units' },
+              { label: 'Lead Time', value: '30 days' },
+              { label: 'Origin', value: 'Zhejiang, China' }
+            ].map((item) => (
+              <div class="bg-gray-50 p-4 rounded-lg border border-gray-100">
+                <div class="text-sm text-gray-500">{item.label}</div>
+                <div class="text-lg font-semibold text-gray-900">{item.value}</div>
+              </div>
+            ))}
+          </div>
+
+          <div class="flex flex-wrap gap-4">
+            <button class="header-get-quote-btn bg-blue-600 text-white px-8 py-3 rounded-md hover:bg-blue-700 transition-colors font-medium">
+              Request Quote
+            </button>
+            <a
+              href="/products/bouncing-pens"
+              class="bg-gray-200 text-gray-800 px-8 py-3 rounded-md hover:bg-gray-300 transition-colors font-medium"
+            >
+              Back to Bouncing Pens
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Ordering Details -->
+  <section class="py-16 bg-gray-50">
+    <div class="container mx-auto px-4">
+      <div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
+        <div class="bg-white p-6 rounded-2xl shadow-md">
+          <h3 class="text-xl font-semibold text-gray-900 mb-3">Order Basics</h3>
+          <ul class="space-y-2 text-gray-700">
+            <li class="flex items-center gap-2"><span class="font-medium">MOQ:</span> 3000 units</li>
+            <li class="flex items-center gap-2"><span class="font-medium">Lead time:</span> 30 days</li>
+            <li class="flex items-center gap-2"><span class="font-medium">Writing width:</span> 0.5 mm</li>
+            <li class="flex items-center gap-2"><span class="font-medium">Ink colors:</span> Red / Blue / Black</li>
+          </ul>
+        </div>
+        <div class="bg-white p-6 rounded-2xl shadow-md">
+          <h3 class="text-xl font-semibold text-gray-900 mb-3">Customization Options</h3>
+          <ul class="space-y-3 text-gray-700">
+            <li>Logo printing with digital printing support</li>
+            <li>Color matching for promotions</li>
+            <li>Sample-based or drawing-based customization</li>
+            <li>Retail-ready packaging support</li>
+          </ul>
+        </div>
+        <div class="bg-white p-6 rounded-2xl shadow-md">
+          <h3 class="text-xl font-semibold text-gray-900 mb-3">Product Gallery</h3>
+          <div class="grid grid-cols-3 gap-2">
+            {images.slice(1, 4).map((img) => (
+              <div class="rounded-lg overflow-hidden bg-gray-50">
+                <img
+                  src={img}
+                  alt="Heart bouncing pen photo"
+                  class="w-full h-20 object-contain bg-white p-2"
+                  loading="lazy"
+                />
+              </div>
+            ))}
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Inquiry Form -->
+  <section class="py-16 bg-white">
+    <div class="container mx-auto px-4">
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-start">
+        <div>
+          <h2 class="text-3xl font-bold text-gray-900 mb-4">Request Pricing & Samples</h2>
+          <p class="text-gray-600 text-lg mb-6">
+            Share your required quantity, logo placement, and target delivery date. We will reply with a custom
+            quotation and sampling plan.
+          </p>
+          <div class="rounded-2xl overflow-hidden shadow-lg">
+            <img
+              src={images[2]}
+              alt="Heart bouncing pen detail"
+              class="w-full h-64 object-contain bg-white p-4"
+            />
+          </div>
+        </div>
+        <div class="bg-gray-50 rounded-2xl shadow-xl p-6 md:p-8">
+          <InquiryForm showModal={false} renderModal={false} />
+        </div>
+      </div>
+    </div>
+  </section>
+</Layout>

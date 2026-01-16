@@ -1,0 +1,170 @@
+---
+import Layout from '../../../layouts/Layout.astro';
+
+const products = [
+  {
+    name: 'Fun Heart Bouncing Ballpoint Pen',
+    description:
+      'Heart topper bouncing pen that doubles as a stress relief toy, designed for school kits and promo giveaways.',
+    moq: '3000 units',
+    leadTime: '30 days',
+    model: '-',
+    href: '/products/bouncing-pens/fun-heart-bouncing-ballpoint-pen',
+    image:
+      'https://res.cloudinary.com/dcfcz3rvj/image/upload/f_auto,q_auto/ali/kf/H9424257d139644d480814d3138912d01S.jpg',
+    gallery: [
+      'https://res.cloudinary.com/dcfcz3rvj/image/upload/f_auto,q_auto/ali/kf/Ha91e1f11de474d07a3564f3743b9f1e28.jpg',
+      'https://res.cloudinary.com/dcfcz3rvj/image/upload/f_auto,q_auto/ali/kf/H0f53979d44734b3c90b487fa3f8256cfQ.jpg',
+      'https://res.cloudinary.com/dcfcz3rvj/image/upload/f_auto,q_auto/ali/kf/H30ea8e8891564d53ac4565831b037b78H.jpg'
+    ],
+    tags: ['Heart topper', 'Stress relief', 'Custom logo']
+  },
+  {
+    name: 'Kawaii Capybara Bouncing Ballpoint Pen',
+    description:
+      'Capybara-themed bouncing pen with ABS body, 0.5 mm writing width, and digital printing for promo gifting.',
+    moq: '3000 pcs',
+    leadTime: '35 days',
+    model: 'Stationery Promotional Pen',
+    href: '/products/bouncing-pens/kawaii-capybara-bouncing-ballpoint-pen',
+    image: 'https://res.cloudinary.com/dcfcz3rvj/image/upload/f_auto,q_auto/ali/kf/Hd112b2dafcdd4293b9e5eae280df457ae.jpg',
+    gallery: [
+      'https://res.cloudinary.com/dcfcz3rvj/image/upload/f_auto,q_auto/ali/kf/Hb837fd8a4cf248ca8f42391c70aa9844l.jpg',
+      'https://res.cloudinary.com/dcfcz3rvj/image/upload/f_auto,q_auto/ali/kf/H5a4726c0cb1d472895b777ebdf8cf4269.jpg',
+      'https://res.cloudinary.com/dcfcz3rvj/image/upload/f_auto,q_auto/ali/kf/H9da8de542f4f40648c59fbf5c6baa54bC.jpg'
+    ],
+    tags: ['Capybara topper', 'ABS body', 'Digital printing']
+  },
+  {
+    name: 'Smooth Writing 0.5mm Bouncing Ballpoint Pen',
+    description:
+      'Smooth writing 0.5 mm ballpoint pen with a playful bouncing top, ideal for stationery gifts and promos.',
+    moq: '3000 pcs',
+    leadTime: '30 days',
+    model: 'Stationery Promotional Pen',
+    href: '/products/bouncing-pens/smooth-writing-0-5mm-ballpoint-pen',
+    image:
+      'https://res.cloudinary.com/dcfcz3rvj/image/upload/f_auto,q_auto/ali/kf/Hd1069cec4eba4dc88eabde7fcef361aac.jpg',
+    gallery: [
+      'https://res.cloudinary.com/dcfcz3rvj/image/upload/f_auto,q_auto/ali/kf/H4ffa9c383d7a43f5bc835d30f33129b8I.jpg',
+      'https://res.cloudinary.com/dcfcz3rvj/image/upload/f_auto,q_auto/ali/kf/H0b486eb5651749118ccdab153309fc31z.jpg',
+      'https://res.cloudinary.com/dcfcz3rvj/image/upload/f_auto,q_auto/ali/kf/H3b1a799f6c2a4ca8a9f19f871dd32c2f0.jpg'
+    ],
+    tags: ['0.5 mm tip', 'Digital printing', 'Gift pen']
+  }
+];
+---
+
+<Layout
+  title="Bouncing Pens - KUKI pens"
+  description="Bouncing pen collection from KUKI pens. Factory-direct stationery with customization options."
+>
+  <section class="bg-blue-600 text-white py-16">
+    <div class="container mx-auto px-4">
+      <p class="uppercase tracking-widest text-sm text-white/70 mb-3">Bouncing Pens</p>
+      <h1 class="text-4xl font-bold mb-4">Bouncing Pen Collection</h1>
+      <p class="text-lg max-w-3xl text-white/90">
+        Fun bouncing pen designs for school and promotional use, made for bulk orders and branding.
+      </p>
+    </div>
+  </section>
+
+  <section class="py-16 bg-white">
+    <div class="container mx-auto px-4">
+      <div class="bg-gray-50 rounded-2xl p-8 shadow-md flex flex-col md:flex-row items-center gap-8">
+        <img
+          src="https://res.cloudinary.com/dcfcz3rvj/image/upload/f_auto,q_auto/ali/kf/H340e90ea58644d0ead4dd84349498298f.jpg"
+          alt="Bouncing pen collection"
+          class="w-full md:w-1/2 h-64 object-contain bg-white p-4 rounded-xl"
+        />
+        <div>
+          <h2 class="text-2xl font-bold text-gray-900 mb-3">Catalog Available on Request</h2>
+          <p class="text-gray-600 mb-6">
+            We are updating this category with new bouncing pen models. Contact us for the latest catalog and pricing.
+          </p>
+          <a
+            href="/contact"
+            class="inline-flex items-center bg-blue-600 text-white px-6 py-3 rounded-md hover:bg-blue-700 transition-colors font-medium"
+          >
+            Contact Us
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="py-16 bg-white">
+    <div class="container mx-auto px-4">
+      <div class="flex items-center justify-between mb-6">
+        <h2 class="text-2xl font-bold text-gray-900">Featured Bouncing Pens</h2>
+        <button class="header-get-quote-btn text-blue-600 font-semibold hover:text-blue-800 transition-colors">
+          Request a Quote
+        </button>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-8">
+        {products.map((product) => (
+          <article class="bg-white rounded-2xl border border-gray-100 shadow-lg overflow-hidden flex flex-col">
+            <img
+              src={product.image}
+              alt={product.name}
+              class="w-full h-60 object-contain bg-white p-4"
+              loading="lazy"
+            />
+            <div class="p-6 flex flex-col gap-4 flex-grow">
+              <div>
+                <h3 class="text-xl font-semibold text-gray-900 mb-2">{product.name}</h3>
+                <p class="text-gray-600">{product.description}</p>
+              </div>
+              <div class="flex flex-wrap gap-2">
+                {product.tags.map((tag) => (
+                  <span class="text-xs font-semibold uppercase tracking-wide bg-blue-50 text-blue-700 px-3 py-1 rounded-full">
+                    {tag}
+                  </span>
+                ))}
+              </div>
+              <div class="grid grid-cols-2 gap-3 text-sm text-gray-700">
+                <div>
+                  <span class="block text-gray-500">MOQ</span>
+                  <span class="font-semibold">{product.moq}</span>
+                </div>
+                <div>
+                  <span class="block text-gray-500">Lead time</span>
+                  <span class="font-semibold">{product.leadTime}</span>
+                </div>
+                <div>
+                  <span class="block text-gray-500">Model</span>
+                  <span class="font-semibold">{product.model}</span>
+                </div>
+              </div>
+              <div class="grid grid-cols-3 gap-2">
+                {product.gallery.map((img) => (
+                  <img
+                    src={img}
+                    alt={`${product.name} detail`}
+                    class="h-20 w-full object-contain bg-white p-2 rounded-lg"
+                    loading="lazy"
+                  />
+                ))}
+              </div>
+              <div class="mt-auto flex flex-wrap gap-3">
+                <a
+                  href={product.href}
+                  class="bg-blue-600 text-white px-5 py-2 rounded-md hover:bg-blue-700 transition-colors font-medium"
+                >
+                  View Details
+                </a>
+                <a
+                  href="/contact"
+                  class="bg-gray-100 text-gray-800 px-5 py-2 rounded-md hover:bg-gray-200 transition-colors font-medium"
+                >
+                  Ask for Catalog
+                </a>
+              </div>
+            </div>
+          </article>
+        ))}
+      </div>
+    </div>
+  </section>
+</Layout>

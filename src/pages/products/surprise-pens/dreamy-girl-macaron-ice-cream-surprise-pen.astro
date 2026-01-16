@@ -1,0 +1,180 @@
+---
+import Layout from '../../../layouts/Layout.astro';
+import InquiryForm from '../../../components/InquiryForm.astro';
+
+const images = [
+  'https://res.cloudinary.com/dcfcz3rvj/image/upload/f_auto,q_auto/ali/kf/Hd6f1078c0d0b4b749cff87db05852660z.jpg',
+  'https://res.cloudinary.com/dcfcz3rvj/image/upload/f_auto,q_auto/ali/kf/Ha2f9d48b63e64b21a7b343fe8cceb84dn.jpg',
+  'https://res.cloudinary.com/dcfcz3rvj/image/upload/f_auto,q_auto/ali/kf/Hfed104e492f24e00878c38e0aaff9135i.jpg',
+  'https://res.cloudinary.com/dcfcz3rvj/image/upload/f_auto,q_auto/ali/kf/H6d51927efeac4752a9b699885d682dd0Z.jpg',
+  'https://res.cloudinary.com/dcfcz3rvj/image/upload/f_auto,q_auto/ali/kf/H453607bb2dc24765be5cfb99189d6493O.jpg',
+  'https://res.cloudinary.com/dcfcz3rvj/image/upload/f_auto,q_auto/ali/kf/H1e68ab94f8654ac4b1189ccd42b49a7b4.jpg'
+];
+---
+
+<Layout
+  title="Dreamy Girl Macaron Ice Cream Surprise Ballpoint Pen - KUKI pens"
+  description="Macaron-colored ice cream surprise ballpoint pen with 0.5 mm gel ink, playful stress-relief topper, and custom branding support."
+>
+  <!-- Hero -->
+  <section class="relative w-full h-[55vh] min-h-[460px] overflow-hidden">
+    <img
+      src={images[0]}
+      alt="Dreamy girl macaron ice cream surprise ballpoint pen"
+      class="absolute inset-0 w-full h-full object-contain bg-slate-900 object-center"
+    />
+    <div class="absolute inset-0 bg-gradient-to-t from-black/75 via-black/35 to-transparent flex items-end">
+      <div class="container mx-auto px-4 py-16 text-white">
+        <p class="uppercase tracking-widest text-sm text-white/70 mb-3">Surprise Pens</p>
+        <h1 class="text-4xl md:text-5xl font-bold mb-4">
+          Dreamy Girl Macaron-Colored Ice Cream Surprise Ballpoint Pen
+        </h1>
+        <p class="text-lg md:text-xl max-w-3xl text-white/90">
+          A sweet ice-cream inspired surprise pen with a playful topper and smooth 0.5 mm gel-ink writing for gifts,
+          promotions, and school stationery bundles.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Product Overview -->
+  <section class="py-16 bg-white">
+    <div class="container mx-auto px-4">
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-start">
+        <div>
+          <div class="grid grid-cols-2 gap-4 mb-6">
+            {images.slice(0, 4).map((img) => (
+              <div class="rounded-xl overflow-hidden shadow-md bg-gray-50">
+                <img
+                  src={img}
+                  alt="Ice cream surprise pen detail"
+                  class="w-full h-48 object-contain bg-white p-3"
+                  loading="lazy"
+                />
+              </div>
+            ))}
+          </div>
+          <div class="rounded-2xl overflow-hidden shadow-xl">
+            <img
+              src={images[4]}
+              alt="Ice cream surprise pen closeup"
+              class="w-full h-72 object-contain bg-white p-4"
+              loading="lazy"
+            />
+          </div>
+        </div>
+
+        <div>
+          <h2 class="text-3xl font-bold text-gray-900 mb-4">Product Highlights</h2>
+          <p class="text-gray-600 text-lg mb-6 leading-relaxed">
+            This macaron-colored ice cream surprise pen blends a playful design with reliable everyday writing. The
+            plastic body keeps it lightweight and gift-ready, while a gel-ink refill provides crisp 0.5 mm lines.
+            Ideal for promotional giveaways, school kits, and creative stationery gift sets.
+          </p>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 mb-8">
+            {[
+              { label: 'Material', value: 'Plastic' },
+              { label: 'Type', value: 'Gel pen' },
+              { label: 'Writing Width', value: '0.5 mm' },
+              { label: 'Ink Color', value: 'Red / Blue / Black' },
+              { label: 'Ink Type', value: 'Gel-ink' },
+              { label: 'Ink Feature', value: 'Normal' },
+              { label: 'Printing', value: 'Digital printing' },
+              { label: 'Logo', value: 'Customized acceptable' },
+              { label: 'Use', value: 'Office & School Pen' },
+              { label: 'Style', value: 'Lovely' },
+              { label: 'MOQ', value: '3000 pcs' },
+              { label: 'Lead Time', value: '30-45 days' },
+              { label: 'Sample Time', value: '7-15 days' },
+              { label: 'Origin', value: 'Zhejiang, China' }
+            ].map((item) => (
+              <div class="bg-gray-50 p-4 rounded-lg border border-gray-100">
+                <div class="text-sm text-gray-500">{item.label}</div>
+                <div class="text-lg font-semibold text-gray-900">{item.value}</div>
+              </div>
+            ))}
+          </div>
+
+          <div class="flex flex-wrap gap-4">
+            <button class="header-get-quote-btn bg-blue-600 text-white px-8 py-3 rounded-md hover:bg-blue-700 transition-colors font-medium">
+              Request Quote
+            </button>
+            <a
+              href="/products/surprise-pens"
+              class="bg-gray-200 text-gray-800 px-8 py-3 rounded-md hover:bg-gray-300 transition-colors font-medium"
+            >
+              Back to Surprise Pens
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Ordering Details -->
+  <section class="py-16 bg-gray-50">
+    <div class="container mx-auto px-4">
+      <div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
+        <div class="bg-white p-6 rounded-2xl shadow-md">
+          <h3 class="text-xl font-semibold text-gray-900 mb-3">Order Basics</h3>
+          <ul class="space-y-2 text-gray-700">
+            <li class="flex items-center gap-2"><span class="font-medium">MOQ:</span> 3000 pcs</li>
+            <li class="flex items-center gap-2"><span class="font-medium">Lead time:</span> 30-45 days</li>
+            <li class="flex items-center gap-2"><span class="font-medium">Writing width:</span> 0.5 mm</li>
+            <li class="flex items-center gap-2"><span class="font-medium">Ink colors:</span> Red / Blue / Black</li>
+          </ul>
+        </div>
+        <div class="bg-white p-6 rounded-2xl shadow-md">
+          <h3 class="text-xl font-semibold text-gray-900 mb-3">Customization Options</h3>
+          <ul class="space-y-3 text-gray-700">
+            <li>Digital logo printing and branding</li>
+            <li>Macaron color matching for campaigns</li>
+            <li>Sample-based or drawing-based customization</li>
+            <li>Gift-ready packaging support</li>
+          </ul>
+        </div>
+        <div class="bg-white p-6 rounded-2xl shadow-md">
+          <h3 class="text-xl font-semibold text-gray-900 mb-3">Product Gallery</h3>
+          <div class="grid grid-cols-3 gap-2">
+            {images.slice(1, 4).map((img) => (
+              <div class="rounded-lg overflow-hidden bg-gray-50">
+                <img
+                  src={img}
+                  alt="Ice cream surprise pen photo"
+                  class="w-full h-20 object-contain bg-white p-2"
+                  loading="lazy"
+                />
+              </div>
+            ))}
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Inquiry Form -->
+  <section class="py-16 bg-white">
+    <div class="container mx-auto px-4">
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-start">
+        <div>
+          <h2 class="text-3xl font-bold text-gray-900 mb-4">Request Pricing & Samples</h2>
+          <p class="text-gray-600 text-lg mb-6">
+            Share your required quantity, target ink colors, and logo placement. We will respond with a quotation and
+            sampling timeline.
+          </p>
+          <div class="rounded-2xl overflow-hidden shadow-lg">
+            <img
+              src={images[5]}
+              alt="Ice cream surprise pen detail"
+              class="w-full h-64 object-contain bg-white p-4"
+            />
+          </div>
+        </div>
+        <div class="bg-gray-50 rounded-2xl shadow-xl p-6 md:p-8">
+          <InquiryForm showModal={false} renderModal={false} />
+        </div>
+      </div>
+    </div>
+  </section>
+</Layout>

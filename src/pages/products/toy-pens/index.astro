@@ -1,0 +1,186 @@
+---
+import Layout from '../../../layouts/Layout.astro';
+
+const products = [
+  {
+    name: 'Cute Little Fish Animal-Shaped Mini Ballpoint Pen',
+    description:
+      'Plastic toy pen with fish topper, 1.0 mm black ink, and custom logo support for school kits and giveaways.',
+    moq: '1000 pcs',
+    leadTime: '30 days',
+    model: 'QN-P2231',
+    href: '/products/toy-pens/cute-little-fish-mini-ballpoint-pen',
+    image:
+      'https://res.cloudinary.com/dcfcz3rvj/image/upload/f_auto,q_auto/ali/kf/H1297b042b05d4473862b0b8c3dcfe347A.jpg',
+    gallery: [
+      'https://res.cloudinary.com/dcfcz3rvj/image/upload/f_auto,q_auto/ali/kf/H6c7988218a854086b684e051dc54eb6bG.jpg',
+      'https://res.cloudinary.com/dcfcz3rvj/image/upload/f_auto,q_auto/ali/kf/H52896f2f361740cbb4a5498c41e9c098F.jpg',
+      'https://res.cloudinary.com/dcfcz3rvj/image/upload/f_auto,q_auto/ali/kf/Hebac9376abd6432a87b1917c5ca8a84eM.jpg'
+    ],
+    tags: ['Plastic body', 'Animal topper', 'Custom logo']
+  },
+  {
+    name: 'Cute Kawaii Large Plush Ballpoint Pen',
+    description:
+      'Oversized plush ballpoint pen with 0.5 mm writing width and multi-color ink options for kid-focused gift sets.',
+    moq: '3000 pcs',
+    leadTime: '30 days',
+    model: 'QN081',
+    href: '/products/toy-pens/cute-kawaii-large-plush-ballpoint-pen',
+    image:
+      'https://res.cloudinary.com/dcfcz3rvj/image/upload/f_auto,q_auto/ali/kf/H1a5da4cc26c54c5c85c63af73ef1387eK.png',
+    gallery: [
+      'https://res.cloudinary.com/dcfcz3rvj/image/upload/f_auto,q_auto/ali/kf/Ha31ab89111144ec5aa153580ff63437bd.png',
+      'https://res.cloudinary.com/dcfcz3rvj/image/upload/f_auto,q_auto/ali/kf/H09703d6a4e32454dbedf45649a924a2da.png',
+      'https://res.cloudinary.com/dcfcz3rvj/image/upload/f_auto,q_auto/ali/kf/H414adec8b2b74d0aa638d60566d9df040.jpg'
+    ],
+    tags: ['Plush body', 'Oversized design', 'Gift ready']
+  },
+  {
+    name: 'Interesting Earth Globe Toy Ballpoint Pen',
+    description:
+      'Globe-themed toy pen with a 1.0 mm tip, promotional-friendly branding space, and a compact plastic body.',
+    moq: '500 pcs',
+    leadTime: '7 days',
+    model: 'QN-P2226',
+    href: '/products/toy-pens/interesting-earth-globe-toy-ballpoint-pen',
+    image:
+      'https://res.cloudinary.com/dcfcz3rvj/image/upload/f_auto,q_auto/ali/kf/H6bab08ffa6894c2b8693695cfb05413ab.jpg',
+    gallery: [
+      'https://res.cloudinary.com/dcfcz3rvj/image/upload/f_auto,q_auto/ali/kf/H4c019c1c676a49e195e78634ce90d841E.jpg',
+      'https://res.cloudinary.com/dcfcz3rvj/image/upload/f_auto,q_auto/ali/kf/H68aee11915494aa3ba5d344b16c3001bU.jpg',
+      'https://res.cloudinary.com/dcfcz3rvj/image/upload/f_auto,q_auto/ali/kf/H480449cee7d8471e8aa3143800609c69H.jpg'
+    ],
+    tags: ['Globe topper', 'Promotional pen', 'Custom logo']
+  }
+];
+---
+
+<Layout
+  title="Toy Pens - KUKI pens"
+  description="Toy pen collection from KUKI pens. Factory-direct stationery with customization options."
+>
+  <section class="relative bg-blue-700 text-white py-16 overflow-hidden">
+    <img
+      src="https://res.cloudinary.com/dcfcz3rvj/image/upload/f_auto,q_auto/ali/kf/H9b569b65abcd48378d719ee24dd6b890o.jpg"
+      alt="Toy pens collection"
+      class="absolute inset-0 w-full h-full object-contain bg-blue-900/60 opacity-25"
+    />
+    <div class="absolute inset-0 bg-gradient-to-r from-blue-900/80 via-blue-800/40 to-transparent"></div>
+    <div class="container mx-auto px-4">
+      <p class="uppercase tracking-widest text-sm text-white/70 mb-3">Toy Pens</p>
+      <h1 class="text-4xl font-bold mb-4">Toy Pen Collection</h1>
+      <p class="text-lg max-w-3xl text-white/90">
+        Playful pen designs for kids, gifts, and promotional campaigns. Custom branding available.
+      </p>
+    </div>
+  </section>
+
+  <section class="py-16 bg-white">
+    <div class="container mx-auto px-4">
+      <div class="grid grid-cols-1 lg:grid-cols-3 gap-8 mb-12">
+        <div class="bg-gray-50 rounded-2xl p-6 shadow-md">
+          <h2 class="text-xl font-semibold text-gray-900 mb-3">Category Snapshot</h2>
+          <ul class="space-y-2 text-gray-700">
+            <li>Animal-shaped toppers for kid-friendly appeal</li>
+            <li>Plastic bodies designed for daily classroom use</li>
+            <li>Custom logo printing for giveaways and promotions</li>
+            <li>MOQ starts from 1000 pcs</li>
+            <li>Standard lead time: 30 days</li>
+          </ul>
+        </div>
+        <div class="lg:col-span-2 bg-gray-50 rounded-2xl p-6 shadow-md flex flex-col md:flex-row items-center gap-6">
+          <img
+            src="https://res.cloudinary.com/dcfcz3rvj/image/upload/f_auto,q_auto/ali/kf/H52896f2f361740cbb4a5498c41e9c098F.jpg"
+            alt="Toy pen assortment"
+            class="w-full md:w-1/2 h-56 object-contain bg-white p-3 rounded-xl"
+          />
+          <div>
+            <h3 class="text-2xl font-bold text-gray-900 mb-3">Catalog Available on Request</h3>
+            <p class="text-gray-600 mb-5">
+              We are expanding the toy pen lineup with new mini and novelty styles. Contact us for the latest catalog,
+              pricing, and branding options.
+            </p>
+            <a
+              href="/contact"
+              class="inline-flex items-center bg-blue-600 text-white px-6 py-3 rounded-md hover:bg-blue-700 transition-colors font-medium"
+            >
+              Contact Us
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <div class="flex items-center justify-between mb-6">
+        <h2 class="text-2xl font-bold text-gray-900">Featured Toy Pens</h2>
+        <button class="header-get-quote-btn text-blue-600 font-semibold hover:text-blue-800 transition-colors">
+          Request a Quote
+        </button>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-8">
+        {products.map((product) => (
+          <article class="bg-white rounded-2xl border border-gray-100 shadow-lg overflow-hidden flex flex-col">
+            <img
+              src={product.image}
+              alt={product.name}
+              class="w-full h-60 object-contain bg-white p-4"
+              loading="lazy"
+            />
+            <div class="p-6 flex flex-col gap-4 flex-grow">
+              <div>
+                <h3 class="text-xl font-semibold text-gray-900 mb-2">{product.name}</h3>
+                <p class="text-gray-600">{product.description}</p>
+              </div>
+              <div class="flex flex-wrap gap-2">
+                {product.tags.map((tag) => (
+                  <span class="text-xs font-semibold uppercase tracking-wide bg-blue-50 text-blue-700 px-3 py-1 rounded-full">
+                    {tag}
+                  </span>
+                ))}
+              </div>
+              <div class="grid grid-cols-2 gap-3 text-sm text-gray-700">
+                <div>
+                  <span class="block text-gray-500">MOQ</span>
+                  <span class="font-semibold">{product.moq}</span>
+                </div>
+                <div>
+                  <span class="block text-gray-500">Lead time</span>
+                  <span class="font-semibold">{product.leadTime}</span>
+                </div>
+                <div>
+                  <span class="block text-gray-500">Model</span>
+                  <span class="font-semibold">{product.model}</span>
+                </div>
+              </div>
+              <div class="grid grid-cols-3 gap-2">
+                {product.gallery.map((img) => (
+                  <img
+                    src={img}
+                    alt={`${product.name} detail`}
+                    class="h-20 w-full object-contain bg-white p-2 rounded-lg"
+                    loading="lazy"
+                  />
+                ))}
+              </div>
+              <div class="mt-auto flex flex-wrap gap-3">
+                <a
+                  href={product.href}
+                  class="bg-blue-600 text-white px-5 py-2 rounded-md hover:bg-blue-700 transition-colors font-medium"
+                >
+                  View Details
+                </a>
+                <a
+                  href="/contact"
+                  class="bg-gray-100 text-gray-800 px-5 py-2 rounded-md hover:bg-gray-200 transition-colors font-medium"
+                >
+                  Ask for Catalog
+                </a>
+              </div>
+            </div>
+          </article>
+        ))}
+      </div>
+    </div>
+  </section>
+</Layout>

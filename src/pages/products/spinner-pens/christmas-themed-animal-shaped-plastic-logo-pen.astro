@@ -1,0 +1,176 @@
+---
+import Layout from '../../../layouts/Layout.astro';
+import InquiryForm from '../../../components/InquiryForm.astro';
+
+const images = [
+  'https://res.cloudinary.com/dcfcz3rvj/image/upload/f_auto,q_auto/ali2/kf/H7f42c7c5637b4beab6825f9e4a19e3fdQ.png',
+  'https://res.cloudinary.com/dcfcz3rvj/image/upload/f_auto,q_auto/ali2/kf/H3759459d89e0416caa98c2d204cd5b871.png',
+  'https://res.cloudinary.com/dcfcz3rvj/image/upload/f_auto,q_auto/ali2/kf/Ha717ab0e49be4cb78aabc75f7d4cb465H.png',
+  'https://res.cloudinary.com/dcfcz3rvj/image/upload/f_auto,q_auto/ali2/kf/H296fd6bb5d67468ba8765e130f8674ce6.png',
+  'https://res.cloudinary.com/dcfcz3rvj/image/upload/f_auto,q_auto/ali2/kf/H8416f08e4cd24ef5bcb425508a749a9ec.png',
+  'https://res.cloudinary.com/dcfcz3rvj/image/upload/f_auto,q_auto/ali2/kf/Hb540c63b9452462b9cc4e99461dec5d3A.png'
+];
+---
+
+<Layout
+  title="Christmas-Themed Animal-Shaped Plastic Logo Pen Children's Holiday Gifts Hot Selling Toys - KUKI pens"
+  description="Christmas-themed animal-shaped plastic logo pen with 1.0 mm writing width, black or blue ink, and custom logo support."
+>
+  <!-- Hero -->
+  <section class="relative w-full h-[55vh] min-h-[460px] overflow-hidden">
+    <img
+      src={images[0]}
+      alt="Christmas-themed animal-shaped plastic logo pen"
+      class="absolute inset-0 w-full h-full object-contain bg-slate-900 object-center"
+    />
+    <div class="absolute inset-0 bg-gradient-to-t from-black/75 via-black/35 to-transparent flex items-end">
+      <div class="container mx-auto px-4 py-16 text-white">
+        <p class="uppercase tracking-widest text-sm text-white/70 mb-3">Spinner Pens</p>
+        <h1 class="text-4xl md:text-5xl font-bold mb-4">
+          Christmas-Themed Animal-Shaped Plastic Logo Pen Children's Holiday Gifts Hot Selling Toys
+        </h1>
+        <p class="text-lg md:text-xl max-w-3xl text-white/90">
+          A holiday-ready animal-shaped ballpoint pen with custom logo options for promotional gifts and toy sets.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Product Overview -->
+  <section class="py-16 bg-white">
+    <div class="container mx-auto px-4">
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-start">
+        <div>
+          <div class="grid grid-cols-2 gap-4 mb-6">
+            {images.slice(0, 4).map((img) => (
+              <div class="rounded-xl overflow-hidden shadow-md bg-gray-50">
+                <img
+                  src={img}
+                  alt="Christmas animal pen detail"
+                  class="w-full h-48 object-contain bg-white p-3"
+                  loading="lazy"
+                />
+              </div>
+            ))}
+          </div>
+          <div class="rounded-2xl overflow-hidden shadow-xl">
+            <img
+              src={images[4]}
+              alt="Christmas pen closeup"
+              class="w-full h-72 object-contain bg-white p-4"
+              loading="lazy"
+            />
+          </div>
+        </div>
+
+        <div>
+          <h2 class="text-3xl font-bold text-gray-900 mb-4">Product Highlights</h2>
+          <p class="text-gray-600 text-lg mb-6 leading-relaxed">
+            This Christmas-themed ballpoint pen pairs a plastic barrel with playful animal styling for holiday
+            promotions. It supports customer logo printing and a smooth 1.0 mm refill with black or blue ink.
+          </p>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 mb-8">
+            {[
+              { label: 'Material', value: 'Plastic' },
+              { label: 'Type', value: 'Ballpoint pen' },
+              { label: 'Writing Width', value: '1.0 mm' },
+              { label: 'Ink Color', value: 'Black / Blue' },
+              { label: 'Model', value: 'Qn-T2201' },
+              { label: 'Novelty', value: 'Yes' },
+              { label: 'Logo', value: "Customer's logo" },
+              { label: 'Use', value: 'Promotional pen' },
+              { label: 'Origin', value: 'Zhejiang, China' },
+              { label: 'MOQ', value: '500 pcs' },
+              { label: 'Lead Time', value: '7 days' },
+              { label: 'Sample', value: 'Available' }
+            ].map((item) => (
+              <div class="bg-gray-50 p-4 rounded-lg border border-gray-100">
+                <div class="text-sm text-gray-500">{item.label}</div>
+                <div class="text-lg font-semibold text-gray-900">{item.value}</div>
+              </div>
+            ))}
+          </div>
+
+          <div class="flex flex-wrap gap-4">
+            <button class="header-get-quote-btn bg-blue-600 text-white px-8 py-3 rounded-md hover:bg-blue-700 transition-colors font-medium">
+              Request Quote
+            </button>
+            <a
+              href="/products/spinner-pens"
+              class="bg-gray-200 text-gray-800 px-8 py-3 rounded-md hover:bg-gray-300 transition-colors font-medium"
+            >
+              Back to Spinner Pens
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Ordering Details -->
+  <section class="py-16 bg-gray-50">
+    <div class="container mx-auto px-4">
+      <div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
+        <div class="bg-white p-6 rounded-2xl shadow-md">
+          <h3 class="text-xl font-semibold text-gray-900 mb-3">Order Basics</h3>
+          <ul class="space-y-2 text-gray-700">
+            <li class="flex items-center gap-2"><span class="font-medium">MOQ:</span> 500 pcs</li>
+            <li class="flex items-center gap-2"><span class="font-medium">Lead time:</span> 7 days</li>
+            <li class="flex items-center gap-2"><span class="font-medium">Ink:</span> 1.0 mm black/blue</li>
+            <li class="flex items-center gap-2"><span class="font-medium">Origin:</span> Zhejiang, China</li>
+          </ul>
+        </div>
+        <div class="bg-white p-6 rounded-2xl shadow-md">
+          <h3 class="text-xl font-semibold text-gray-900 mb-3">Customization Options</h3>
+          <ul class="space-y-3 text-gray-700">
+            <li>Customer logo printing on the barrel</li>
+            <li>Color matching for holiday campaigns</li>
+            <li>Sample-based or drawing-based customization</li>
+            <li>Gift-ready packaging support</li>
+          </ul>
+        </div>
+        <div class="bg-white p-6 rounded-2xl shadow-md">
+          <h3 class="text-xl font-semibold text-gray-900 mb-3">Product Gallery</h3>
+          <div class="grid grid-cols-3 gap-2">
+            {images.slice(1, 4).map((img) => (
+              <div class="rounded-lg overflow-hidden bg-gray-50">
+                <img
+                  src={img}
+                  alt="Christmas pen photo"
+                  class="w-full h-20 object-contain bg-white p-2"
+                  loading="lazy"
+                />
+              </div>
+            ))}
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Inquiry Form -->
+  <section class="py-16 bg-white">
+    <div class="container mx-auto px-4">
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-start">
+        <div>
+          <h2 class="text-3xl font-bold text-gray-900 mb-4">Request Pricing & Samples</h2>
+          <p class="text-gray-600 text-lg mb-6">
+            Share your target quantity, branding details, and delivery schedule. We will respond with pricing,
+            sampling options, and a confirmed production timeline.
+          </p>
+          <div class="rounded-2xl overflow-hidden shadow-lg">
+            <img
+              src={images[5]}
+              alt="Christmas pen detail"
+              class="w-full h-64 object-contain bg-white p-4"
+            />
+          </div>
+        </div>
+        <div class="bg-gray-50 rounded-2xl shadow-xl p-6 md:p-8">
+          <InquiryForm showModal={false} renderModal={false} />
+        </div>
+      </div>
+    </div>
+  </section>
+</Layout>
